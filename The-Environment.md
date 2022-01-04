@@ -1,4 +1,3 @@
-# The Environment
 HewDraw-Remix (referred to as "HDR" from here on out) is written in [Rust](https://www.rust-lang.org/), which means that we use the `rustc` and `cargo` toolchains.
 
 We actually use a varation of `cargo`, called [`cargo-skyline`](https://github.com/jam1garner/cargo-skyline), which has been modified to target the Nintendo Switch when using the [Skyline](https://github.com/skyline-dev/skyline) modloader.
