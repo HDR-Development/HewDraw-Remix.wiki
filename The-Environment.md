@@ -12,7 +12,7 @@ Here is a list of the tools/dependencies that we recommend to assist you in the 
 
 
 ## Setting up `cargo-skyline`
-First, you will need to have installed [rustup](https://rustup.rs/). **NOTE**: If you are on Linux or any other operating system which has it's own package manager, please install via the link provided, otherwise you might run into issues during the installation process.
+First, you will need to have installed [rustup](https://rustup.rs/). **NOTE**: If you are on Linux or any other operating system which has it's own package manager, PLEASE install via the link provided, not your package manager (such as `apt-get` or `pacman`), otherwise you WILL run into major, difficult to resolve issues during the build process.
 
 After you have installed and set up rustup, it would be in your best interest to at least familiarize yourself with the `cargo` package manager and to do some simple applications to also familiarize yourself with the language if you have not already. If you are familiar with programming concepts and computer science, skimming the [rust book](https://doc.rust-lang.org/book/) will likely help get you up to speed with the language and it's paradigms.
 
