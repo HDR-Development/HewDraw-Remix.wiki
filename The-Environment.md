@@ -30,8 +30,7 @@ git clone https://github.com/HDR-Development/HewDraw-Remix
 ```
 in a directory of your choice. This will clone the full HDR repository and should get you all set up to begin working with the source.
 
-If you are using GitHub desktop,
-TECHY PLEASE FILL THIS OUT
+If you are using GitHub desktop, nagivate to the `File` menu and then click on `Clone repository...` which will take you to the Clone Repository menu. From there, click on the `URL` tab on the far right and copy `https://github.com/HDR-Development/HewDraw-Remix` into the `Repository URL` field. Under the `Local Path` field, choose an empty folder to clone the repo into and then click the `Clone` button and let GitHub clone the files to your device.
 
 ## Smashline
 HDR uses a toolchain for writing code for Smash known as [smashline](https://github.com/blu-dev/smashline). If you are not yet familiar with smashline, please feel free to familiarize yourself with its concepts and capabilities over at the [smashline wiki](https://github.com/blu-dev/smashline/wiki).
