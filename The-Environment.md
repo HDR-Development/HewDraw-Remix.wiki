@@ -1,6 +1,6 @@
 HewDraw-Remix (referred to as "HDR" from here on out) is written in [Rust](https://www.rust-lang.org/), which means that we use the `rustc` and `cargo` toolchains.
 
-We actually use a varation of `cargo`, called [`cargo-skyline`](https://github.com/jam1garner/cargo-skyline), which has been modified to target the Nintendo Switch when using the [Skyline](https://github.com/skyline-dev/skyline) modloader.
+We actually use a variation of `cargo`, called [`cargo-skyline`](https://github.com/jam1garner/cargo-skyline), which has been modified to target the Nintendo Switch when using the [Skyline](https://github.com/skyline-dev/skyline) modloader.
 
 Here is a list of the tools/dependencies that we recommend to assist you in the development process:
 * [Visual Studio Code](https://code.visualstudio.com/)
@@ -13,6 +13,8 @@ Here is a list of the tools/dependencies that we recommend to assist you in the 
 
 ## Setting up `cargo-skyline`
 First, you will need to have installed [rustup](https://rustup.rs/). **NOTE**: If you are on Linux or any other operating system which has it's own package manager, PLEASE install via the link provided, not your package manager (such as `apt-get` or `pacman`), otherwise you WILL run into major, difficult to resolve issues during the build process.
+
+NOTE: As of right now, there is an issue with the latest rustup versions that cause cargo-skyline to no longer function properly. You can download the Windows installer for rustup 1.24.3 [here](https://static.rust-lang.org/rustup/archive/1.24.3/x86_64-pc-windows-msvc/rustup-init.exe).
 
 After you have installed and set up rustup, it would be in your best interest to at least familiarize yourself with the `cargo` package manager and to do some simple applications to also familiarize yourself with the language if you have not already. If you are familiar with programming concepts and computer science, skimming the [rust book](https://doc.rust-lang.org/book/) will likely help get you up to speed with the language and it's paradigms.
 
