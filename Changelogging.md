@@ -1,8 +1,6 @@
-# Changelogging
-
 HDR is a massive project, and as such it is vitally important to keep track of everything that changes, both for developmental and referential purposes
 
-**<span style="color:red">PLEASE MAKE NOTE OF ALL VALUE CHANGES</span>** 
+# **PLEASE MAKE NOTE OF ALL VALUE CHANGES** 
 It cannot be overstated how essential this is and how much time and energy is wasted having to chase after and verify missing or incorrect data
 
 ## How to Measure Certain Data
@@ -108,6 +106,8 @@ Data from each part of the move should be separated into its own subsection if t
 
 Both examples below are acceptable:
 
+<br></br>
+
 Back Air
 - [+] Damage (early/late): 10.0/9.0% -> 11.0/10.0%
 - [+] KBG: 80 -> 90
@@ -120,6 +120,7 @@ Back Air
    - [+] Damage: 9.0% -> 10.0%
    - [+] KBG: 80 -> 90
 
+<br></br>
 However, if more than a couple parenthesis are being used, the data should be separated into subsections like the lower example
 
 Subsections should be ordered either by order of appearance (early/mid/late), by sweetspot to sourspot (ie Mewtwo's tail moves are base/mid/tip), or by distance outward from the character (shoulder/arm/hand)
