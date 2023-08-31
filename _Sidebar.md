@@ -2,11 +2,11 @@
 * [Home][home]
 * [The Environment][environment]
 * [Dev Builds][devbuilds]
-* [Pull Requests][pullrequests]
+* [Contributor Guide][contribguide]
 * [Changelogging][changelogging]
 
 [home]: https://github.com/HDR-Development/HewDraw-Remix/wiki
 [environment]: https://github.com/HDR-Development/HewDraw-Remix/wiki/The-Environment
 [devbuilds]: https://github.com/HDR-Development/HewDraw-Remix/wiki/Dev-Builds
-[pullrequests]: https://github.com/HDR-Development/HewDraw-Remix/wiki/Making-A-Pull-Request
+[contribguide]: https://github.com/HDR-Development/HewDraw-Remix/wiki/Contributor-Guide
 [changelogging]: https://github.com/HDR-Development/HewDraw-Remix/wiki/Changelogging
