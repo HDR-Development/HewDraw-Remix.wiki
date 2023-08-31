@@ -1,8 +1,8 @@
 # Table of Contents
 * [Home][home]
 * [The Environment][environment]
-* [Dev Builds][devbuilds]
 * [Contributor Guide][contribguide]
+* [Dev Builds][devbuilds]
 * [Changelogging][changelogging]
 
 [home]: https://github.com/HDR-Development/HewDraw-Remix/wiki
