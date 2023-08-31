@@ -1,6 +1,7 @@
 HDR is a massive project, and as such it is vitally important to keep track of everything that changes, both for developmental and referential purposes
 
-# **PLEASE MAKE NOTE OF ALL VALUE CHANGES** 
+# **PLEASE MAKE NOTE OF ALL VALUE CHANGES**
+
 It cannot be overstated how essential this is and how much time and energy is wasted having to chase after and verify missing or incorrect data
 
 ## How to Measure Certain Data
