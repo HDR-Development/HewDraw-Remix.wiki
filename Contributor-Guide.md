@@ -16,7 +16,7 @@ The pipeline for submissions is as follows:
 Pull Requests must contain all of the following:
 
 ### Changelog
-- A detailed and accurate changelog of the adjustments made. For information on how to make changelogs, please refer to the [Changelogging](./Changelogging.md) section of the guide
+- A detailed and accurate changelog of the adjustments made. For information on how to make changelogs, please refer to the [Changelogging](https://github.com/HDR-Development/HewDraw-Remix/wiki/Changelogging) section of the guide
 
 ### Hitbox Comparisons
 - If any hitboxes were adjusted in size and/or position, comparison images of each distinct frame of activity must be shown both
