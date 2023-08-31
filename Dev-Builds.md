@@ -1,5 +1,3 @@
-# Intro to Dev Builds
-
 ## Code Edits
 The code for each character’s moves can be found in their respective folder inside the main fighters folder. If a particular move’s script is not present, then it is still using the base game’s code and will need to be reimplemented if being changed
 
