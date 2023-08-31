@@ -1,5 +1,3 @@
-# Making a Pull Request
-
 ## Submission Guidelines and Policies
 HDR is open source, and contributions are welcome and highly appreciated! To help those who want to make contributions do so, and to help us ensure that they fit into the vision of the game that we want to make, we want to provide an outline and general process to follow
 
