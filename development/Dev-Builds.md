@@ -31,7 +31,7 @@ To apply the changes to an existing build, replace the respective file file foun
 ## Assets
 To add new or adjusted animations, the config.json found in the root of hdr-assets will need to be updated. If the animation is replacing one that exists in vanilla, it only needs to be placed in the character’s c00 folder and added to the `share-to-add` list. If the animation is for an entirely new move, it needs to be added to all c0X folders and added to the `new-dir-files` list
 
-For details on how to structure the assets folder for a pull request, please see the "Pull Request Components" section of the [Contributor Guide](https://github.com/HDR-Development/HewDraw-Remix/wiki/Contributor-Guide)
+For details on how to structure the assets folder for a pull request, please see the "Pull Request Components" section of the [Contributor Guide](https://github.com/HDR-Development/HewDraw-Remix/wiki/development/Contributor-Guide)
 
 
 ## Build Arguments
