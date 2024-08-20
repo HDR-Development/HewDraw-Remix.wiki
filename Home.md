@@ -1,6 +1,6 @@
 Welcome to the HewDraw-Remix wiki!
 
-For release version changelogs, please check out [Releases](https://github.com/HDR-Development/HewDraw-Remix/wiki/changelogs/Releases)
+For release version changelogs, please check out [Releases](https://github.com/HDR-Development/HewDraw-Remix/wiki/Releases)
 
 For help getting started with development, please go to [The Environment](https://github.com/HDR-Development/HewDraw-Remix/wiki/development/The-Environment)
 
