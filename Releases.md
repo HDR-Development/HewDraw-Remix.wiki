@@ -2,14 +2,11 @@ This table contains changelogs for all current and previous versions
 
 | Current Versions | Release Date |
 |:---:|:---:|
-| [v0.47.4-pre-release](https://github.com/HDR-Development/HewDraw-Remix/wiki/v0.47.4%E2%80%90pre%E2%80%90release) | 12/02/2024 |
-| [v0.47.3-pre-release](https://github.com/HDR-Development/HewDraw-Remix/wiki/v0.47.3%E2%80%90pre%E2%80%90release) | 11/15/2024 |
-| [v0.47.2-pre-release](https://github.com/HDR-Development/HewDraw-Remix/wiki/v0.47.2%E2%80%90pre%E2%80%90release) | 10/24/2024 |
-| [v0.47.0-pre-release](https://github.com/HDR-Development/HewDraw-Remix/wiki/v0.47.0%E2%80%90pre%E2%80%90release) | 10/18/2024 |
-| [v0.46.1-beta](https://github.com/HDR-Development/HewDraw-Remix/wiki/v0.46.1%E2%80%90beta) | 08/24/2024 |
+| [v0.47.4-beta](https://github.com/HDR-Development/HewDraw-Remix/wiki/v0.47.4%E2%80%90beta) | 12/04/2024 |
 
 | Previous Versions | Release Date |
 |:---:|:---:|
+| [v0.46.1-beta](https://github.com/HDR-Development/HewDraw-Remix/wiki/v0.46.1%E2%80%90beta) | 08/24/2024 |
 | [v0.45.40-beta](https://docs.google.com/document/d/1NqXmmWoAotwRMWZSlH9MGUa11EiptekPtfZesyPAdh8) | 08/01/2024 |
 | [v0.44.30](https://docs.google.com/document/d/1S7MPxSGmwQVnxq10mPkUJsc8Vg_8fUfaEkrJnPmvIN8) | 06/08/2024 |
 | [v0.44.18](https://docs.google.com/document/d/1Ldb7oeFe15ukNPWsa5RabasEmT6_v33voGoec94kxTw) | 05/16/2024 |
