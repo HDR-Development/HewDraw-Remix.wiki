@@ -2,6 +2,7 @@ This table contains changelogs for all current and previous versions
 
 | Current Versions | Release Date |
 |:---:|:---:|
+| [v0.48.9-pre-release](https://github.com/HDR-Development/HewDraw-Remix/wiki/v0.48.9%E2%80%90pre%E2%80%90release) | 05/18/2025 |
 | [v0.48.8-pre-release](https://github.com/HDR-Development/HewDraw-Remix/wiki/v0.48.8%E2%80%90pre%E2%80%90release) | 05/11/2025 |
 | [v0.48.7-pre-release](https://github.com/HDR-Development/HewDraw-Remix/wiki/v0.48.7%E2%80%90pre%E2%80%90release) | 05/11/2025 |
 | [v0.48.5-pre-release](https://github.com/HDR-Development/HewDraw-Remix/wiki/v0.48.5%E2%80%90pre%E2%80%90release) | 05/08/2025 |
