@@ -81,5 +81,5 @@ The easiest way to reinstall on emulator is also to use the launcher. This proce
 
 ### Manually
 
-1. Follow the steps for [uninstalling](https://github.com/HDR-Development/HewDraw-Remix/wiki/Uninstalling---Reinstalling-the-Game#uninstalling-1)
+1. Follow the steps for [uninstalling](https://github.com/HDR-Development/HewDraw-Remix/wiki/Uninstalling-or-Reinstalling-the-Game#uninstalling-hdr)
 2. Follow the HDR section in the [installation guide](https://github.com/HDR-Development/HewDraw-Remix/wiki/Installing-the-Game#emulator)
