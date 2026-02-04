@@ -74,7 +74,7 @@ The following settings you can set according to your preference and PC performan
 
 ### Dragony emulator
 
-If something in this section isn't called out, don't touch it!
+If something in this section isn't called out, don't touch it
 
 1. Click Options -> Settings -> Graphics
 2. Set Graphics Backend to Vulkan
