@@ -173,7 +173,7 @@ See [here](https://github.com/HDR-Development/HewDraw-Remix/wiki/Switch-%E2%80%9
 
 See [here](https://github.com/HDR-Development/HewDraw-Remix/wiki/Switch-%E2%80%90-Common-Issues#my-game-behaves-oddly-and-i-just-updated-hdr-andor-added-andor-removed-non-hdr-mods).
 
-### The game crashes when I'm unlocked a character
+### The game crashes when I'm unlocking a character
 
 See [here](https://github.com/HDR-Development/HewDraw-Remix/wiki/Switch-%E2%80%90-Common-Issues#the-game-crashes-when-im-unlocking-a-character).
 
