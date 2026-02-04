@@ -6,11 +6,11 @@ This page will cover some of the more common issues and their solutions for peop
 
 #### Solution
 
-Reboot the switch. Remove it from the dock, hold the power button for a few seconds, and tap Power Options -> Restart.
+Ensure you're on the latest Switch firmware. If so, reboot the switch. Remove it from the dock, hold the power button for a few seconds, and tap Power Options -> Restart. If you need to update your firmware, do so (don't forget to update atmosphere and hekate as necessary), launch HDR, and if you still get a black screen, reboot the switch one more time.
 
 #### Explanation
 
-HDR uses a custom HID (input) system module that causes the game to freeze on first boot. This is known and expected.
+HDR uses a custom HID (input) system module that causes the game to freeze on first boot and requires the latest firmware. This is known and expected.
 
 ### Moves and characters don't have any effects
 
