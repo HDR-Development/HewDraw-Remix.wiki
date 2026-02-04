@@ -106,3 +106,13 @@ To solve these issues:
 
 1. For some reason, every now and then, seemingly randomly, Arcropolis's mod cache will corrupt or become outdated when mods change, leading to undefined and odd behavior. Deleting the cache folder will force Arcropolis to regenerate the cache based on the currently mods in the mods folder.
 2. Arcropolis won't generate a conflict file for certain multi-slot skins that conflict with HDR, but only for certain slots due to the way HDR assets handle file sharing. So if you have a multi-slot skin for Joker, for example, and Arcropolis said it had a conflict on the down-tilt animation, it probably only listed that conflict for slot 1. You either have to go delete the down-tilt animation from all the other slots or delete the skin mod entirely.
+
+### The game crashes when I'm unlocking a character
+
+#### Solution
+
+Unlock characters in vanilla Ultimate or import a [fully unlocked save](https://github.com/HDR-Development/HewDraw-Remix/wiki/Post%E2%80%90Installation-Recommendations#fully-unlocked-save).
+
+#### Explanation
+
+This is a known issue with the character unlock process in HDR.
