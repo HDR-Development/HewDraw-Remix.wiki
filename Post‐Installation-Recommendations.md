@@ -32,7 +32,7 @@ UI mods tend to be hit or miss whether they work with HDR or not. Most font mods
 
 Stage and custom character / moveset* mods are **incompatible** with HDR.
 
-\* Custom characters / movesets *can* be compatible with HDR, but the mod author must develop them with HDR compatibility in mind.
+\* Custom characters / movesets *can* be compatible with HDR, but the mod author must develop them with HDR compatibility in mind. For more info, see [this FAQ](https://github.com/HDR-Development/HewDraw-Remix/wiki/Frequently-Asked-Questions#do-custom-characters--movesets-work)
 
 ### Latency slider / frame buffer mods
 
