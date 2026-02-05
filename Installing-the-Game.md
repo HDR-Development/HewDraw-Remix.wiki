@@ -112,4 +112,4 @@ If you encounter any issues, see the appropriate troubleshooting page for your p
 
 ## Post-Installation
 
-Check out the post-installation page for recommendations.
+Check out the [post-installation page](https://github.com/HDR-Development/HewDraw-Remix/wiki/Post%E2%80%90Installation-Recommendations) for recommendations.
