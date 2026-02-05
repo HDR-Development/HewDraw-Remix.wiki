@@ -116,3 +116,19 @@ Unlock characters in vanilla Ultimate or import a [fully unlocked save](https://
 #### Explanation
 
 This is a known issue with the character unlock process in HDR.
+
+### I see a message about the "HID system module" when I launch the game
+
+#### Solution
+
+Ensure you're on the latest firmware, then either
+1. perform a [reinstall](https://github.com/HDR-Development/HewDraw-Remix/wiki/Uninstalling-or-Reinstalling-the-Game), or
+2. copy the `atmosphere` folder over from the latest HDR release (either [beta](https://github.com/HDR-Development/HDR-Releases/releases/latest/download/switch-package.zip) or [prerelease](https://github.com/HDR-Development/HDR-Prereleases/releases/latest/download/switch-package.zip)), overwriting or merging if asked
+
+If you go with option 2, then you need to copy the files over using Hekate USB Tools or by plugging the SD card into a PC.
+
+**Either way**, once you finish with one of the solutions, attempt to launch HDR again. It will get stuck on a black screen. At this point, completely reboot the switch (or reboot to payload), then launch the game again.
+
+#### Explanation
+
+HDR uses a custom HID module to modify the stick gate values of GameCube controllers for better game feel. Sometimes, this module doesn't install properly, or a user deletes it due to firmware compatibility issues without know what it is. The game *is technically* playable without this module, but GameCube controller users will most likely notice issues.
