@@ -2,7 +2,7 @@
 
 This page will cover some of the more common issues and their solutions for people playing on Switch consoles.
 
-### I installed the game, launched it, and it's stuck on a black screen
+### I installed the game, launched it, and it's stuck on a black screen (or I rebooted the switch and it's stuck on the boot logo)
 
 #### Solution
 
