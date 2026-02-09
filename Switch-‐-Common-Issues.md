@@ -8,7 +8,12 @@ This page will cover some of the more common issues and their solutions for peop
 
 Ensure you're on the latest Switch firmware. If so, reboot the switch. Remove it from the dock, hold the power button for a few seconds, and tap Power Options -> Restart.
 
-If you need to update your firmware, do so (**don't forget to update atmosphere and hekate as necessary**), launch HDR, and if you still get a black screen, reboot the switch one more time.
+If you need to update your firmware, then
+1. delete `sd:/atmosphere/contents/0100000000000013`
+2. update the firmware (**don't forget to update atmosphere and hekate as necessary**)
+3. in the HDR launcher, tools -> install beta (or prerelease)
+4. in the HDR launcher again, tools -> install prerelease (or beta)
+5. launch HDR, and if you get a black screen again, reboot one more time
 
 #### Explanation
 
