@@ -40,6 +40,8 @@ The Switch version of HDR comes with a built-in arena latency slider. Use your d
 
 Citrusy emulator users can download the [local latency slider](https://github.com/saad-script/local-latency-slider/releases/latest). This plugin lets you see ping between you and your opponent (if they're also using the plugin) on the local wireless CSS, as well as adjust your FPS and frame buffer using the dpad. If your machine can't consistently reach 120 FPS, you can press X to switch to 60++ mode, which removes 1 frame of input delay.
 
+**Note** that adjusting FPS is incompatible with the new SSBU Sync delay mod (built into the latest HDR prerelease), and you **will** experience issues if attempted.
+
 ## HDR Launcher Setup for Emulators
 
 Switch users get the HDR launcher by default, but emulator users need to set it up manually.
