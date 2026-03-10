@@ -11,9 +11,8 @@ Ensure you're on the latest Switch firmware. If so, reboot the switch. Remove it
 If you need to update your firmware, then
 1. delete `sd:/atmosphere/contents/0100000000000013`
 2. update the firmware (**don't forget to update atmosphere and hekate as necessary**)
-3. in the HDR launcher, tools -> install beta (or prerelease)
-4. in the HDR launcher again, tools -> install prerelease (or beta)
-5. launch HDR, and if you get a black screen again, reboot one more time
+3. copy the `atmosphere` folder from a fresh HDR switch-package.zip to your SD card
+4. launch HDR, and if you get a black screen again, reboot one more time
 
 #### Explanation
 
