@@ -46,7 +46,7 @@ There are two ways to accomplish this on Switch.
 
 1. Hold L while launching the game.
     - This will disable **all** mods and launch vanilla Ultimate.
-2. Boot the HDR launcher and open Tools -> Mod Manager. Inside the mod manager, disable `hdr`, `hdr-assets`, and `hdr-stages`.
+2. Boot the HDR launcher and open Tools -> Arcadia. Inside the mod manager, disable `hdr`, `hdr-assets`, and `hdr-stages`.
     - This will only disable HDR itself and leave other mods enabled.
 
 If booting *modded* vanilla Ult is something you wish to do frequently, then you can use the Mod Manager to set up different workspaces, one (or more) with the three HDR mods enabled and one (or more) with them disabled.
